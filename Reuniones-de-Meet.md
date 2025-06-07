@@ -23,7 +23,7 @@ Nos Reunimos a realizamos el diagrama de clases y Yohana subió a GitHub el prog
 María termino de realizar el diagramas de clases y lo subió a GitHub.
 Anabella, Nadia y Claudia Empezamos a rellenar el Proyecto ABP y El Modelo de documentación IEEE830
 
-**Sábado 7 de Mayo de Junio:**
-Todos los miembros terminamos de completar la documentación del modelo IEEE830 y realizamos el crud para la base de datos
+**Sábado 7 de Mayo de Junio:15:00 hasta 19:25**
+Todos los miembros nos reunimos y terminamos de completar la documentación del modelo IEEE830 y realizamos el crud para la base de datos.
 
 **Domingo 8 de Mayo de Junio:0.**
