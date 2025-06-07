@@ -1,10 +1,10 @@
-**Integrantes: **
+**Integrantes:**
 Anabella Lujan Medrano (Scrum Master), Nadia Anahi Zambon, Gabriel Agustin Pavon Molina, Maria Soledad Scarlata, Claudia Del Pilar Farias y Yohana Eugenia Grosso
 
 **Jueves 29:**
 Primera Reunión para ver como vamos a realizar el trabajo.
 
-**Viernes 30 de Mayo: **
+**Viernes 30 de Mayo:**
 Realizo el boceto de modelo Entidad-Relación.
 
 **Domingo 1 de Junio:** 
@@ -24,6 +24,6 @@ María termino de realizar el diagramas de clases y lo subió a GitHub.
 Anabella, Nadia y Claudia Empezamos a rellenar el Proyecto ABP y El Modelo de documentación IEEE830
 
 **Sábado 7 de Mayo de Junio:**
-Anabella, Nadia Y Claudia terminar de completar la documentación del modelo IEEE830
+Todos los miembros terminamos de completar la documentación del modelo IEEE830 y realizamos el crud para la base de datos
 
 **Domingo 8 de Mayo de Junio:0.**
