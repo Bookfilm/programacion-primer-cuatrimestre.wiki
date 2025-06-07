@@ -24,6 +24,9 @@ María termino de realizar el diagramas de clases y lo subió a GitHub.
 Anabella, Nadia y Claudia Empezamos a rellenar el Proyecto ABP y El Modelo de documentación IEEE830
 
 **Sábado 7 de Mayo de Junio:15:00 hasta 19:25**
-Todos los miembros nos reunimos y terminamos de completar la documentación del modelo IEEE830 y realizamos el crud para la base de datos.
+Todos los miembros nos reunimos y terminamos de completar la documentación del modelo IEEE830 y realizamos el Crud para la base de datos.
+Claudia subió el script del Crud de la tabla Rol.
+Nadia subió el script del Crud de la tabla Sesión.
+Gabriel subió el diagrama Entidad Relación en GitHub. 
 
 **Domingo 8 de Mayo de Junio:0.**
