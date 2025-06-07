@@ -1,0 +1,226 @@
+Estándar  de Especificación de requisitos de la IEEE. Estándar 830.
+  
+INTRODUCCIÓN:
+
+Este documento será guía del proceso de desarrollo del Proyecto BookMatch.
+
+   1.1. Propósito .
+
+Registro de todas las actividades y tareas por realizar y las que se vayan corroborando para los partícipes del grupo y profesores.
+
+
+   1.2. Alcance:
+
+BookMatch es la app a desarrollar, dirigida  a la comunidad en general, creada y administrada por desarrolladores web. 
+
+   1.3. Personal Involucrado
+
+| Nombre | Rol | Correo | Github | DNI |
+| :---- | :---- | :---- | :---- | :---- |
+| Anabella Lujan Medrano | Scrum Master | Analujan761@gmail.com | Anaabella | 46717059 |
+| Nadia Anahì Zambòn | Miembro | Nadianahi.20@gmail.com | Nadiazambon | 32589779 |
+| Claudia Del Pilar Farias | Miembro | claudiafarias1881@gmail.com | Claudiafarias2022 | 28432825 |
+| Gabriel Agustin Pavon Molina | Miembro | gabi.pavonmolina@gmail.com | gabipavon01 | 43273165 |
+| Yohana Eugenia Grosso | Miembro | yohi.grosso@gmail.com | yohigf | 33061552 |
+| Maria Soledad Scarlata | Miembro | scarlatamarias@gmail.com | mariasoledadscarlata | 21967307 |
+
+
+1.4  DEFINICIONES, ABREVIATURAS Y ACRÓNIMOS
+
+Definición de todos los términos, abreviaturas y acrónimos necesarios para interpretar apropiadamente este documento. En ella se pueden indicar referencias a uno o más 
+     1.4.1 IEEE: Instituto de Ingeniería Eléctrico y Electrónico
+     1.4.2 …..
+
+
+
+
+1.5 Referencias
+
+Relación completa de todos los documentos implicados en la especificación de requisitos de software,identificando de cada documento el título, referencia (si procede), fecha y organización que lo proporciona.
+
+| Referencia | Título | Ruta | Fecha | Autor |
+| :---- | :---- | :---- | :---- | :---- |
+| GitHub | Grupo21 | https://github.com/Bookfilm/grupo21 | 7/06 | grupo21 |
+
+
+
+
+1.6 RESUMEN
+
+En las secciones posteriores se definen los atributos generales del software, los requerimientos funcionales y no funcionales, también las diferentes interfaces del sistema. Este documento se redacta según las SRS IEEE 830 estándar para la planificación.
+
+2. DESCRIPCIÓN GENERAL
+
+2.1 PERSPECTIVA DEL PRODUCTO
+
+BookMatch pretende ser una app que permita  a los usuarios acceder de forma ágil, incorporando su acervo personal, expresar sus preferencias literarias y acceder a través de una lista común lo que deseen a leer y así acceder a otras ofertas de libros con un simple “Match” en la comunidad. 
+Con el registro de usuarios a través de un menú iterativo de Python que no permitirá la duplicación de registros y con una modularidad simple no ocupa espacio de almacenamiento permitiendo poder descargarse de cualquier dispositivo con conexión a internet.
+Existen 3 grupos de módulos o funcionalidades:
+
+Transversales: se usan en los dos módulos siguientes: Administrador y Usuario estándar.
+
+Administradores: Acceso a los datos completos de la plataforma y funcionalidades con permisos especiales para la gestión de la app/pág. web.
+
+Usuarios estándares: módulo principalmente usado para registrar su biblioteca personal y poder hacer el intercambio limitado con el resto de la comunidad.
+
+
+Módulos transversales:
+
+Control de acceso
+Gestión de la Base de Datos
+
+Módulo de administración:
+
+ Gestión de usuarios
+ Notificaciones
+Atención al Usuario
+
+Módulos de usuario finales:
+
+ Gestionar la carga de datos.
+Búsqueda de “Match”
+Realizar una denuncia.
+
+2.2 FUNCIONALIDAD DEL PRODUCTO
+
+| Módulo | Función |
+| :---- | :---- |
+| Control de acceso | Permite que los diferentes usuarios se registren en la plataforma por medio de un formulario de registro con pocos datos y posterior a una validación con gmail y foto de DNI. |
+| Control de acceso | Permite recuperar contraseña. |
+| Control de acceso | Se encarga de garantizar la seguridad y controlar que cada persona pueda acceder únicamente a su información o en el caso de los administradores a la información para la cual están autorizados. |
+| Control de acceso | Posterior al registro permite el inicio de sesión para poder registrar su biblioteca personal y preferencias.  |
+| Gestión de Match (emparejamiento)  | Permite que los usuarios registrados hagan emparejamiento en base a sus gustos personales de libros con otras personas en un radio aproximado a su ubicación. |
+| Mensajería Privada  | La plataforma debe permitir que los usuarios concerten una cita o forma de intercambio según sus comodidades.  |
+| Gestión de perfil  | Cada perfil tendrá un historial de emparejamientos previos para que otros usuarios vean si les favorece crear un intercambio. |
+|  | Un administrador puede visualizar todas los perfiles, corroborar su historial y controlar la denuncia. Un usuario final únicamente podrá modificar sus propia biblioteca y denuncias, también podrá ver la información pública de otros usuarios. |
+
+2.3 CARACTERÍSTICAS DE LOS ADMINISTRADORES
+
+| Tipo de Usuario | Profesión | habilidades | Actividades |
+| :---- | :---- | :---- | :---- |
+| Administrador | técnica o profesional | Habilidades en uso del internet y herramientas ofimática | ● Gestionar usuarios ● Generar informes de indicadores de la plataformas ● atención al cliente |
+
+
+
+2.4 RESTRICCIONES
+
+La plataforma debe desarrollarse usando el lenguaje de programación Python.
+Base de datos precario.
+Solo se permite el acceso dentro del área nacional.
+sin adaptación para discapacitados.
+requiere que la plataforma sea desplegada allí
+Equipo limitado de 6 miembros con poca experiencia.
+Para registrar usuarios en el sistema deben ser aceptados o aprobados por el administrador.
+La plataforma debe estar blindada de ataques de malware.
+La plataforma debe funcionar en el 95% de los dispositivos del mercado en navegadores Chrome, Firefox, Opera, Safari.
+Falta de control de Netiquetas.
+
+2.5 SUPOSICIONES Y DEPENDENCIAS (Legal, humano, técnico)
+
+El software debe funcionar correctamente para la actualización de sistemas futuros.
+La plataforma debe integrarse mediante API para las librerías públicas.
+Los usuarios deben estar conectados a internet para poder utilizar la plataforma.
+Las denuncias serán monitoreadas por los administradores con tiempo de espera para la respuesta
+Regulación de acceso a la plataforma solo para mayores de edad (+18).
+
+2.6 EVOLUCIÓN PREVISIBLE DEL SISTEMA
+
+Terminos y condiciones
+Control de daños del libro (denuncias)
+Se plantea el uso de herramientas biométricas para la verificación de la identidad de los ciudadanos al momento de intercambio de libros, por ejemplo por reconocimiento de rostro facial de usuarios.
+Añadir otro de formatos de libros, por ejemplo audiolibros
+Añadir diferentes categorías de usuario, por ejemplo premium, medio y básico.
+Los usuarios premium pueden realizar eventos masivos con la comunidad.
+Comunidad por géneros, sagas, autores, etc.
+Incentivos para los usuarios destacados (más intercambios, mejor puntuación), por ejemplo órdenes de compra en librerías.
+Convenios con editoriales o Librerías.
+Crear un espacio de compra-venta de libros por y para los usuarios.
+
+3. REQUISITOS ESPECÍFICOS
+
+3.1 REQUISITOS COMUNES DE LAS INTERFACES
+
+Entradas: datos personales, librería personal, preferencias(match) y denuncias.
+
+Salida: Libros precargados, Historial de perfiles, Mensajería Privada(match).
+
+3.1.1 INTERFACES DE USUARIO
+
+La plataforma debe adaptarse a la mayoría de dispositivos móviles, celulares, tablets y también computadores de escritorio.
+La plataforma debe tener el logo de las entidades aliadas del proyecto en el menú superior: Librerías o Editoriales.
+Debe existir un mensaje de explicación o informativo en cada una de las pantallas que indique lo que el usuario puede realizar en la plataforma.
+Los colores que debe utilizarse son: Blanco, negro, lavanda y turquesa.
+
+3.1.2 INTERFACES DE SOFTWARE
+
+la plataforma debe integrarse con una API por medio de servicios web, de bibliotecas públicas
+Descripción:  Es un servicio web que permite a los desarrolladores acceder a los datos de libros y otros recursos de la biblioteca digital Open Library la https://openlibrary.org/developers/api
+Propósito: Visualizar la información de los libros ej: autor, isbn, sinopsis, etc.
+
+3.1.3 INTERFACES DE COMUNICACIÓN
+
+Base de Datos: Mysql; Python
+Control de Acceso: Gmail
+
+3.2 REQUISITOS FUNCIONALES
+
+
+3.2.1 REQUISITO FUNCIONAL 
+
+Control de Denuncias.
+Control de Mayores de Edad.
+Debe contar con un inicio de sesión.
+Validación doble ingreso de contraseña
+Definir rol usuario diferenciado, ej: premium, medium, base.
+Menú iterativo
+
+
+3.3 REQUISITOS NO FUNCIONALES
+ 
+ Modularidad. El código fuente debe estar estructurado en módulos, clases y funciones independientes para facilitar la escalabilidad, mantenimiento y comprensión.
+Legibilidad. El código fuente debe ser claro, con variables, funciones, módulos y clases descriptivas.
+Usabilidad. La interfaz de consola debe ser intuitiva y permitir al usuario interactuar fácilmente con el programa. (Mensajes claros)
+
+3.3.1 REQUISITOS DE RENDIMIENTO
+
+BookMatch debe soportar 200 usuarios al mismo tiempo registrando datos sin negar el servicio.
+Las interfaces gráficas o vistas deben cargar en menos de 10 segundos.
+La plataforma debe funcionar en equipos android con 500 mb de memoria ram.
+
+3.3.2 SEGURIDAD
+
+Los datos personales deben almacenarse en una base de datos cifrada
+La conexión desde los navegadores deberá realizarse usando https
+La plataforma debe evitar ataques de malware.
+Debe existir una archivo donde se registren todos los errores que ejecute el programa en el servidor.
+El sistema debe contar con diferentes roles para diferentes niveles de acceso
+El servidor debe enviar emails desde un servidor dns que no esté en listas negras de spammers.
+
+3.3.3 FIABILIDAD
+
+Para la publicación del sistema deben resolverse más del 90% de los errores o fallos encontrados en la fase de pruebas.
+Para las actualizaciones se deben realizar una resolución de al menos 3 errores encontrados por los usuarios.
+El sistema debe garantizar un tiempo de recuperación de errores menor a 10 minutos.
+El soporte técnico no debe ser mayor a 20 minutos.
+
+
+3.3.4 DISPONIBILIDAD
+
+El sistema debe estar disponible el 99% del tiempo anual.
+El sistema debe garantizar disponibilidad para 200 usuarios accediendo al mismo tiempo.
+
+3.3.5 MANTENIBILIDAD
+
+La plataforma será desplegada en sistemas Windows y debe ser actualizada periódicamente en tiempos no mayores a 6 meses.
+El lenguaje de programación debe ser un lenguaje de programación que se encuentre entre los 10 lenguajes de programación más utilizados.
+El equipo necesario para actualizar el software debe tener conocimientos básicos en sistemas operativos a servidores web, programación orientada a objetos, y bases de datos relacionales.
+
+3.3.6 PORTABILIDAD
+
+El sistema debe realizarse en un lenguaje de programación open source, no pueden usarse lenguajes de programación de propietarios privados.
+La plataforma debe funcionar correctamente en los navegadores Chrome, firefox, safari, opera. Windows, Mac, Linux, Android, IOS, firefoxOS.
+
+3.5 RESTRICCIONES DE DISEÑO
+
+Debe usar el lenguaje de programación orientado a objetos en Python.
+Debe usar el lenguaje de Base de Datos Relacional Mysql.
