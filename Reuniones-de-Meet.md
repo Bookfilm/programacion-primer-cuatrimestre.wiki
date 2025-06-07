@@ -1,4 +1,4 @@
-Integrantes: 
+**Integrantes: **
 Anabella Lujan Medrano (Scrum Master), Nadia Anahi Zambon, Gabriel Agustin Pavon Molina, Maria Soledad Scarlata, Claudia Del Pilar Farias y Yohana Eugenia Grosso
 
 **Jueves 29:**
